@@ -1,5 +1,7 @@
 # Daily CPI Interpolation
 
+[![Zenodo DOI for all versions](https://zenodo.org/badge/DOI/10.5281/zenodo.25464997.svg)](https://doi.org/10.5281/zenodo.25464997)
+
 This repository provides Stata and R tools to interpolate monthly average Consumer Price Index (CPI) to the daily frequency. This allows for the construction of daily real series—such as real commodity prices.
 
 ## ⚠️ The Problem with Standard Monthly CPI
@@ -69,7 +71,7 @@ This script performs the data alignment and interpolation:
 
 ## 📄 Reference
 
-[Software v1.0.0](https://github.com/SSEconomics/daily-cpi/releases/tag/v1.0.0) · [Citation](CITATION.cff)
+Snudden, S. (2026). *Daily CPI Interpolation in Stata and R* ([v1.0.0](https://github.com/SSEconomics/daily-cpi/releases/tag/v1.0.0)) [Computer software]. Zenodo. <https://doi.org/10.5281/zenodo.25464998> · [Citation file](CITATION.cff)
 
 The code provided here replicates the data construction methodology utilized in:
 

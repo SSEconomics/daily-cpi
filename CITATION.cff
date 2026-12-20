@@ -9,6 +9,8 @@ authors:
   affiliation: Wilfrid Laurier University
   orcid: https://orcid.org/0000-0002-4033-3235
 version: 1.0.0
+doi: "10.5281/zenodo.25464998"
+commit: "13220e98ab2f3edeca2c84bcfa4575b3b27cf013"
 date-released: '2026-12-20'
 repository-code: https://github.com/SSEconomics/daily-cpi
 abstract: Stata and R scripts interpolate monthly average consumer prices to a daily frequency for constructing
