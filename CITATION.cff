@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: Cite this release and Benmoussa, Ellwanger and Snudden (2026) for the method. Record the vintage
+  of the monthly CPI input.
+title: Daily CPI Interpolation in Stata and R
+type: software
+authors:
+- family-names: Snudden
+  given-names: Stephen
+  affiliation: Wilfrid Laurier University
+  orcid: https://orcid.org/0000-0002-4033-3235
+version: 1.0.0
+date-released: '2026-12-20'
+repository-code: https://github.com/SSEconomics/daily-cpi
+abstract: Stata and R scripts interpolate monthly average consumer prices to a daily frequency for constructing
+  daily real commodity prices. The repository includes an Excel example. The monthly input series is maintained
+  separately.
+keywords:
+- consumer price index
+- daily interpolation
+- real prices
+- Stata
+- R
+references:
+- type: article
+  title: 'Carpe Diem: Can daily oil prices improve model-based forecasts of the real price of crude oil?'
+  year: 2026
+  journal: International Journal of Forecasting
+  doi: 10.1016/j.ijforecast.2025.02.009
+  authors:
+  - family-names: Benmoussa
+    given-names: Amor Aniss
+  - family-names: Ellwanger
+    given-names: Reinhard
+  - family-names: Snudden
+    given-names: Stephen
+    affiliation: Wilfrid Laurier University
+    orcid: https://orcid.org/0000-0002-4033-3235

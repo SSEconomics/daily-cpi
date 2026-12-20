@@ -68,6 +68,9 @@ This script performs the data alignment and interpolation:
 ---
 
 ## 📄 Reference
+
+[Software v1.0.0](https://github.com/SSEconomics/daily-cpi/releases/tag/v1.0.0) · [Citation](CITATION.cff)
+
 The code provided here replicates the data construction methodology utilized in:
 
 > **Carpe Diem: Can daily oil prices improve model-based forecasts of the real price of crude oil?** > Amor Aniss Benmoussa, Reinhard Ellwanger, and Stephen Snudden.  

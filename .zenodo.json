@@ -1,0 +1,21 @@
+{
+  "title": "Daily CPI Interpolation in Stata and R",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Snudden, Stephen",
+      "affiliation": "Wilfrid Laurier University",
+      "orcid": "0000-0002-4033-3235"
+    }
+  ],
+  "description": "Stata and R scripts interpolate monthly average consumer prices to a daily frequency for constructing daily real commodity prices. The repository includes an Excel example. The monthly input series is maintained separately.",
+  "keywords": [
+    "consumer price index",
+    "daily interpolation",
+    "real prices",
+    "Stata",
+    "R"
+  ],
+  "license": "other-closed",
+  "notes": "Cite this release and Benmoussa, Ellwanger and Snudden (2026) for the method. Record the vintage of the monthly CPI input. This archive does not grant a new license. Existing terms apply to each file."
+}
